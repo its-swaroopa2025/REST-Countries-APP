@@ -23,29 +23,6 @@ Users can browse countries, search by country name, filter by region, and view d
 - **Abkhazia Flag Support:** Added a custom flag image fallback for Abkhazia.
 - **Backend Integration:** Uses a Node.js and Express backend to communicate with the REST Countries API.
 - **Environment Variables:** Stores the API key in a `.env` file instead of exposing it in frontend JavaScript.
----
-## Live site:https://country-explorer-by-swaroopa.netlify.app/
-## 🌐 Live Demo
-
-⚠️ The Netlify live site is temporarily unavailable due to usage limits.
-
-👉 You can still explore the project here:
-🔗 GitHub Repository: https://github.com/its-swaroopa2025/REST-Countries-APP
-
----
-
-## 📂 How to Run Locally
-
-1. Clone the repository:
-git clone https://github.com/its-swaroopa2025/REST-Countries-APP.git
-  
-2. Open the folder
-
-3. Open `index.html` in your browser
-
----
-
-✨ This project will be live again once Netlify resets usage limits.
 
 
 ## 🛠️ Technologies Used
