@@ -1,0 +1,25 @@
+{
+  "name": "rest-countries-project",
+  "version": "1.0.0",
+  "description": "A responsive web application that allows users to explore information about countries using the REST Countries API. This project demonstrates API handling, dynamic UI rendering, and modern frontend features like dark/light mode.",
+  "main": "country.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/its-swaroopa2025/REST-Countries-APP.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/its-swaroopa2025/REST-Countries-APP/issues"
+  },
+  "homepage": "https://github.com/its-swaroopa2025/REST-Countries-APP#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0"
+  }
+}
